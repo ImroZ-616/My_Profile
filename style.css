@@ -1,0 +1,120 @@
+/* Reset some default spacing */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main content area */
+main {
+    display: flex;
+    padding: 20px;
+}
+
+/* Section (main content) */
+section {
+    flex: 3;
+}
+
+/* Aside (side note) */
+aside {
+    flex: 1;
+    background-color: #ecf0f1;
+    padding: 15px;
+    margin-left: 20px;
+    border-radius: 8px;
+}
+
+/* Articles spacing */
+article {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Image styling */
+img {
+    border-radius: 50%;
+    margin-top: 10px;
+}
+
+/* Only style normal links, not images */
+a:not(:has(img)) {
+    text-decoration: none;
+    color: white;
+    background-color: #3498db;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+
+a:hover {
+    background-color: #2980b9;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 20px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Preformatted text */
+pre {
+    background: #222;
+    color: #0f0;
+    padding: 10px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+/* Data list styling */
+dl {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+dt {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    color: #555;
+}
